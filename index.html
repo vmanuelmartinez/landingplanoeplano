@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[NOME DA CORRETORA] | Corretora Plano & Plano</title>
+<meta name="description" content="Encontre seu apartamento com [NOME DA CORRETORA], corretora especialista em imóveis Plano & Plano. Fale agora pelo WhatsApp.">
+
+<!-- Open Graph (pré-visualização ao compartilhar o link) -->
+<meta property="og:title" content="[NOME DA CORRETORA] | Corretora Plano & Plano">
+<meta property="og:description" content="Encontre seu apartamento com atendimento direto e especializado.">
+<meta property="og:type" content="website">
+
+<!-- ============================================================ -->
+<!-- GOOGLE TAG MANAGER — troque GTM-XXXXXXX pelo seu ID real     -->
+<!-- ============================================================ -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+<!-- Fim GTM -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#FAF7F0;
+    --paper-line:#E4DED0;
+    --ink:#1E2A38;
+    --blueprint:#2F5D82;
+    --blueprint-deep:#16324A;
+    --brass:#A9825A;
+    --whatsapp:#25D366;
+    --grid-line: rgba(30,42,56,0.10);
+    --radius: 4px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Work Sans', sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.6;
+  }
+  .mono{font-family:'IBM Plex Mono', monospace; letter-spacing:.04em;}
+  a{color:inherit;}
+
+  /* ---------- HERO / BLUEPRINT ---------- */
+  .hero{
+    position:relative;
+    background:var(--blueprint-deep);
+    color:#F2F6F8;
+    overflow:hidden;
+    padding: 28px 20px 60px;
+  }
+  @media (max-width:480px){
+    .hero{ padding: 20px 16px 44px; }
+  }
+  .hero-topbar{
+    display:flex; align-items:center; justify-content:space-between;
+    max-width:1040px; margin:0 auto 40px;
+    font-size:.78rem;
+    gap:10px;
+  }
+  @media (max-width:480px){
+    .hero-topbar{ margin-bottom:26px; font-size:.68rem; }
+  }
+  .hero-topbar .brand{
+    font-family:'Fraunces', serif; font-size:1.05rem; font-weight:600; letter-spacing:.02em;
+  }
+  @media (max-width:360px){
+    .hero-topbar .brand{ font-size:.92rem; }
+  }
+  .hero-topbar .creci{ opacity:.75; white-space:nowrap; }
+
+  .blueprint-bg{
+    position:absolute; inset:0; z-index:0; opacity:.55;
+    background-image:
+      linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+  .floorplan-svg{
+    position:absolute; right:-40px; bottom:-30px; width:min(560px, 60vw);
+    opacity:.35; z-index:0; pointer-events:none;
+  }
+  @media (max-width:720px){ .floorplan-svg{ display:none; } }
+
+  .hero-content{
+    position:relative; z-index:1; max-width:1040px; margin:0 auto;
+    display:grid; grid-template-columns: 1.1fr 0.9fr; gap:40px; align-items:end;
+  }
+  @media (max-width:900px){ .hero-content{ grid-template-columns:1fr; gap:28px; } }
+  @media (max-width:480px){ .hero-content{ gap:22px; } }
+
+  .hero-eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:.75rem; text-transform:uppercase; color:var(--brass);
+    margin-bottom:18px;
+  }
+  .hero-eyebrow::before{ content:''; width:22px; height:1px; background:var(--brass); display:inline-block; }
+
+  h1{
+    font-family:'Fraunces', serif; font-weight:500; font-size:clamp(1.7rem, 7vw, 3.1rem);
+    line-height:1.12; margin-bottom:18px; max-width:14ch;
+  }
+  h1 em{ font-style:italic; color:var(--brass); }
+
+  .hero p.lede{
+    font-size:1.05rem; opacity:.85; max-width:42ch; margin-bottom:30px;
+  }
+  @media (max-width:480px){
+    h1{ margin-bottom:14px; }
+    .hero p.lede{ font-size:.95rem; margin-bottom:22px; }
+  }
+
+  .cta-row{ display:flex; gap:12px; flex-wrap:wrap; }
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    padding:14px 22px; border-radius:var(--radius); border:none;
+    font-weight:600; font-size:.95rem; cursor:pointer; text-decoration:none;
+    transition:transform .15s ease, opacity .15s ease;
+  }
+  @media (max-width:480px){
+    .cta-row{ flex-direction:column; }
+    .btn{ width:100%; padding:15px 18px; }
+  }
+  .btn:hover{ transform:translateY(-1px); }
+  .btn-whatsapp{ background:var(--whatsapp); color:#08320f; }
+  .btn-phone{ background:transparent; color:#F2F6F8; border:1px solid rgba(242,246,248,.4); }
+
+  /* ---------- TITLE BLOCK CARD (contact/broker card) ---------- */
+  .titleblock{
+    position:relative; z-index:1;
+    background:var(--paper); color:var(--ink);
+    border:1px solid var(--paper-line);
+    padding:22px 22px 18px;
+    box-shadow: 0 18px 40px rgba(0,0,0,.28);
+  }
+  @media (max-width:480px){
+    .titleblock{ padding:18px 16px 14px; }
+    .titleblock dl{ font-size:.78rem; }
+  }
+  .titleblock-row{
+    display:flex; justify-content:space-between; font-size:.68rem;
+    text-transform:uppercase; color:#6b7280; border-bottom:1px solid var(--paper-line);
+    padding-bottom:8px; margin-bottom:12px;
+  }
+  .titleblock h3{
+    font-family:'Fraunces', serif; font-size:1.3rem; font-weight:600; margin-bottom:4px;
+  }
+  .titleblock .role{ font-size:.85rem; color:var(--blueprint); margin-bottom:14px; }
+  .titleblock dl{ display:grid; grid-template-columns:auto 1fr; gap:4px 12px; font-size:.82rem; }
+  .titleblock dt{ color:#6b7280; }
+  .titleblock dd{ font-weight:500; }
+
+  /* ---------- SECTIONS ---------- */
+  section{ max-width:1040px; margin:0 auto; padding:64px 20px; }
+  @media (max-width:480px){ section{ padding:44px 16px; } }
+  .section-eyebrow{
+    font-size:.75rem; text-transform:uppercase; color:var(--brass);
+    display:flex; align-items:center; gap:8px; margin-bottom:14px;
+  }
+  .section-eyebrow::before{ content:''; width:22px; height:1px; background:var(--brass); }
+  h2{
+    font-family:'Fraunces', serif; font-weight:500; font-size:clamp(1.5rem,3vw,2.1rem);
+    max-width:20ch; margin-bottom:14px;
+  }
+  .section-lede{ max-width:56ch; color:#4b5563; margin-bottom:36px; }
+
+  .cards{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  @media (max-width:800px){ .cards{ grid-template-columns:1fr; } }
+  @media (max-width:480px){ .cards{ gap:14px; } .card{ padding:18px; } }
+  .card{
+    border:1px solid var(--paper-line); padding:24px; background:#fff;
+    position:relative;
+  }
+  .card .tag{
+    font-size:.7rem; color:var(--blueprint); margin-bottom:10px; display:block;
+  }
+  .card h4{ font-family:'Fraunces', serif; font-size:1.05rem; margin-bottom:8px; }
+  .card p{ font-size:.9rem; color:#4b5563; }
+
+  /* ---------- FORM SECTION ---------- */
+  .form-section{
+    background:var(--blueprint-deep); color:#F2F6F8;
+  }
+  .form-wrap{
+    max-width:1040px; margin:0 auto; padding:64px 20px;
+    display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start;
+  }
+  @media (max-width:800px){ .form-wrap{ grid-template-columns:1fr; } }
+  .form-side h2{ color:#fff; }
+  .form-side p{ opacity:.8; max-width:40ch; }
+
+  form{ background:var(--paper); color:var(--ink); padding:26px; border:1px solid var(--paper-line); }
+  @media (max-width:480px){ form{ padding:20px 16px; } }
+  .form-group{ margin-bottom:16px; }
+  .form-group label{ display:block; font-size:.78rem; text-transform:uppercase; color:#6b7280; margin-bottom:6px; }
+  .form-group input, .form-group select{
+    width:100%; padding:11px 12px; border:1px solid #cfcabb; border-radius:var(--radius);
+    font-size:16px; background:#fff; font-family:'Work Sans', sans-serif;
+  }
+  .form-group input:focus, .form-group select:focus{
+    outline:2px solid var(--blueprint); outline-offset:1px;
+  }
+  .btn-submit{
+    width:100%; background:var(--ink); color:#fff; padding:14px; border:none;
+    font-weight:600; border-radius:var(--radius); cursor:pointer; font-size:1rem;
+  }
+  .btn-submit:hover{ background:var(--blueprint-deep); }
+  .form-note{ font-size:.75rem; color:#6b7280; margin-top:10px; }
+
+  footer{
+    text-align:center; padding:28px 20px; font-size:.78rem; color:#6b7280;
+    border-top:1px solid var(--paper-line);
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .btn{ transition:none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- GTM (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- Fim GTM (noscript) -->
+
+<section class="hero" style="padding-top:0;">
+  <div class="blueprint-bg"></div>
+
+  <!-- Planta baixa estilizada, referência visual ao "Plano & Plano" -->
+  <svg class="floorplan-svg" viewBox="0 0 500 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="20" y="20" width="460" height="380" stroke="#7FA8C4" stroke-width="1.5"/>
+    <line x1="20" y1="200" x2="300" y2="200" stroke="#7FA8C4" stroke-width="1.5"/>
+    <line x1="300" y1="20" x2="300" y2="400" stroke="#7FA8C4" stroke-width="1.5"/>
+    <line x1="300" y1="260" x2="480" y2="260" stroke="#7FA8C4" stroke-width="1.5"/>
+    <!-- porta -->
+    <path d="M300 230 A 30 30 0 0 1 330 260" stroke="#7FA8C4" stroke-width="1"/>
+    <!-- cotas -->
+    <line x1="20" y1="410" x2="300" y2="410" stroke="#7FA8C4" stroke-width="0.6" stroke-dasharray="4 3"/>
+    <line x1="300" y1="410" x2="480" y2="410" stroke="#7FA8C4" stroke-width="0.6" stroke-dasharray="4 3"/>
+    <text x="140" y="120" fill="#7FA8C4" font-family="IBM Plex Mono" font-size="11">SALA</text>
+    <text x="140" y="140" fill="#7FA8C4" font-family="IBM Plex Mono" font-size="9">28,4 M²</text>
+    <text x="60" y="300" fill="#7FA8C4" font-family="IBM Plex Mono" font-size="11">QUARTO</text>
+    <text x="60" y="320" fill="#7FA8C4" font-family="IBM Plex Mono" font-size="9">16,1 M²</text>
+    <text x="350" y="150" fill="#7FA8C4" font-family="IBM Plex Mono" font-size="11">SUÍTE</text>
+    <text x="350" y="340" fill="#7FA8C4" font-family="IBM Plex Mono" font-size="11">VARANDA</text>
+  </svg>
+
+  <div class="hero-topbar">
+    <span class="brand">Plano &amp; Plano</span>
+    <span class="creci mono">CRECI [SEU NÚMERO]</span>
+  </div>
+
+  <div class="hero-content">
+    <div>
+      <span class="hero-eyebrow mono">Corretora autorizada</span>
+      <h1>Seu apartamento tem <em>planta</em>, endereço e um bom motivo pra visitar hoje</h1>
+      <p class="lede">Atendimento direto com [NOME DA CORRETORA], sem intermediários. Me conta o que você procura e eu já te mando as opções disponíveis.</p>
+
+      <div class="cta-row">
+        <a href="https://wa.me/55SEUNUMEROAQUI?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20im%C3%B3veis."
+           class="btn btn-whatsapp" id="btn-whatsapp" target="_blank" rel="noopener">
+           WhatsApp direto
+        </a>
+        <a href="tel:+55SEUNUMEROAQUI" class="btn btn-phone" id="btn-ligar">
+          Ligar agora
+        </a>
+      </div>
+    </div>
+
+    <div class="titleblock">
+      <div class="titleblock-row mono">
+        <span>Ficha do imóvel</span>
+        <span>Escala 1:50</span>
+      </div>
+      <h3>[NOME DA CORRETORA]</h3>
+      <p class="role">Corretora de imóveis · Plano &amp; Plano</p>
+      <dl>
+        <dt>Região</dt><dd>[BAIRROS / REGIÕES]</dd>
+        <dt>CRECI</dt><dd>[NÚMERO]</dd>
+        <dt>Atendimento</dt><dd>Seg. a sáb., 9h–19h</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="motivos">
+  <span class="section-eyebrow mono">Por que falar comigo</span>
+  <h2>Atendimento de quem conhece cada planta do empreendimento</h2>
+  <p class="section-lede">Três motivos pra conversar antes de fechar com qualquer corretora.</p>
+
+  <div class="cards">
+    <div class="card">
+      <span class="tag mono">01 · Especialidade</span>
+      <h4>Foco na região</h4>
+      <p>Acompanho de perto os lançamentos e prontos da [BAIRROS / REGIÕES], com metragens e valores atualizados.</p>
+    </div>
+    <div class="card">
+      <span class="tag mono">02 · Agilidade</span>
+      <h4>Resposta no mesmo dia</h4>
+      <p>Você manda a mensagem, eu já te retorno com as opções que batem com o que você procura — sem enrolação.</p>
+    </div>
+    <div class="card">
+      <span class="tag mono">03 · Confiança</span>
+      <h4>Corretora registrada</h4>
+      <p>CRECI ativo [NÚMERO] e atendimento oficial pela Plano &amp; Plano, do início da visita até a entrega das chaves.</p>
+    </div>
+  </div>
+</section>
+
+<section class="form-section" style="max-width:none; padding:0;">
+  <div class="form-wrap">
+    <div class="form-side">
+      <span class="section-eyebrow mono">Receber opções</span>
+      <h2>Me conta o que você procura</h2>
+      <p>Preencha os dados abaixo — ao enviar, o formulário já abre uma conversa comigo no WhatsApp com essas informações.</p>
+    </div>
+
+    <form id="lead-form">
+      <div class="form-group">
+        <label for="nome">Nome completo</label>
+        <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+      </div>
+      <div class="form-group">
+        <label for="telefone">WhatsApp / telefone</label>
+        <input type="tel" id="telefone" name="telefone" required placeholder="(11) 99999-9999">
+      </div>
+      <div class="form-group">
+        <label for="regiao">Região de interesse</label>
+        <select id="regiao" name="regiao" required>
+          <option value="">Selecione...</option>
+          <option value="zona_norte">Zona Norte</option>
+          <option value="zona_sul">Zona Sul</option>
+          <option value="zona_leste">Zona Leste</option>
+          <option value="zona_oeste">Zona Oeste</option>
+          <option value="centro">Centro</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-submit" id="btn-enviar-form">Quero receber opções</button>
+      <p class="form-note">Ao enviar, você será direcionado ao WhatsApp para continuar a conversa.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© [NOME DA CORRETORA] — Corretora autorizada Plano &amp; Plano · CRECI [NÚMERO] · Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  window.dataLayer = window.dataLayer || [];
+  const WHATSAPP_NUMBER = "55SEUNUMEROAQUI"; // só números, com DDI+DDD, ex: 5511999999999
+
+  document.getElementById('btn-whatsapp').addEventListener('click', function () {
+    dataLayer.push({ event: 'click_whatsapp', category: 'Contato', action: 'Clique WhatsApp - Hero' });
+  });
+
+  document.getElementById('btn-ligar').addEventListener('click', function () {
+    dataLayer.push({ event: 'click_telefone', category: 'Contato', action: 'Clique Telefone - Hero' });
+  });
+
+  document.getElementById('lead-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const nome = document.getElementById('nome').value.trim();
+    const telefone = document.getElementById('telefone').value.trim();
+    const regiaoSelect = document.getElementById('regiao');
+    const regiaoTexto = regiaoSelect.options[regiaoSelect.selectedIndex].text;
+
+    // Evento de conversão para o GTM/Google Ads/Meta Ads
+    dataLayer.push({
+      event: 'form_submission',
+      category: 'Lead',
+      action: 'Envio Formulario',
+      lead_regiao: regiaoSelect.value
+    });
+
+    // Monta a mensagem e abre o WhatsApp já com os dados preenchidos.
+    // Isso garante que o lead chegue direto, mesmo sem um CRM/backend configurado.
+    const mensagem = `Olá! Me chamo ${nome} (${telefone}) e tenho interesse em imóveis na região: ${regiaoTexto}.`;
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensagem)}`;
+    window.open(url, '_blank');
+  });
+
+  // Tracking de profundidade de rolagem — útil para otimizar campanhas de anúncio
+  (function () {
+    const marcos = [25, 50, 75, 100];
+    const enviados = new Set();
+    window.addEventListener('scroll', function () {
+      const altura = document.documentElement.scrollHeight - window.innerHeight;
+      const percentual = Math.round((window.scrollY / altura) * 100);
+      marcos.forEach(function (marco) {
+        if (percentual >= marco && !enviados.has(marco)) {
+          enviados.add(marco);
+          dataLayer.push({ event: 'scroll_depth', category: 'Engajamento', action: `Scroll ${marco}%` });
+        }
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>
